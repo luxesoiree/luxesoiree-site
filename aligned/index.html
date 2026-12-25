@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aligned waitlist | Luxe Soirée</title>
+<link rel="icon" href="/aligned/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://luxesoireellc.com/aligned">
+<meta property="og:title" content="Finally, someone to talk money with.">
+<meta property="og:description" content="Meet Sage, the AI money coach inside Aligned. Join the waitlist.">
+<meta property="og:url" content="https://luxesoireellc.com/aligned">
+<meta property="og:image" content="https://luxesoireellc.com/aligned/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Meet Sage, the AI money coach inside Aligned. Budget, pay off debt and split the bill. Join the waitlist.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Aligned's own look: system type (Inter off Apple), two weights, pills, 24px bubbles. */
+:root{color-scheme:light dark;--page:light-dark(#F5F4F1,#121212);--tile:light-dark(#FFFFFF,#1C1C1C);--ink:light-dark(#171717,#F5F5F5);--soft:light-dark(#525252,#C6C6C6);--line:light-dark(#E5E5E5,#383838);--strong:light-dark(#858585,#6B6B6B);
+--mine:light-dark(#F5F4F1,#2E2E2E);--his:light-dark(#ECFCCB,#26330F);--btn:light-dark(#171717,#D9F99D);--btnT:light-dark(#FFFFFF,#171717);--btnH:light-dark(#333333,#BEF264);--err:light-dark(#B91C1C,#F87171);--ring:light-dark(#3F6212,#D9F99D)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--page);color:var(--ink);font:400 17px/1.5 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}:focus-visible{outline:2px solid var(--ring);outline-offset:3px}
+.in{width:min(1160px,100% - 32px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;align-items:center;gap:10px;height:60px;font-weight:600;font-size:18px}.top>svg{width:32px;height:32px}.by{margin-left:auto;display:inline-flex;align-items:center;gap:7px;min-height:44px;text-decoration:none;font-weight:400;font-size:15px;color:var(--soft)}.by svg{width:98px;height:16px;margin-top:-3px;color:var(--ink)}.by:hover svg{opacity:.65}
+.grid{display:grid;grid-template-areas:"h" "chat" "form" "sub";gap:0}
+h1{grid-area:h;font-size:clamp(34px,9.4vw,58px);line-height:1.04;padding-top:4px}
+.sub{grid-area:sub;color:var(--soft);margin-top:18px;max-width:32em}
+/* the chat tile: fixed height, so a longer line never moves the page */
+.chat{grid-area:chat;position:relative;height:392px;margin-top:20px;cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent;background:var(--tile);border-radius:24px;overflow:clip}
+#sage{position:absolute;left:50%;bottom:10px;width:178px;height:211px;transform:translateX(-50%);overflow:visible;z-index:2}
+.talk{position:absolute;inset:0 0 226px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;z-index:3;padding:0 16px}
+.b{font-size:16px;line-height:1.4;padding:12px 16px;width:fit-content;max-width:290px;transform-origin:0 100%}
+.me{align-self:flex-end;background:var(--mine);border-radius:24px 24px 8px 24px;transform-origin:100% 100%}
+.he{background:var(--his);border-radius:24px 24px 24px 8px;position:relative;min-width:168px}
+.he::after{content:"";position:absolute;left:122px;bottom:-11px;border:solid transparent;border-width:12px 0 0 14px;border-top-color:var(--his)}
+.b[hidden]{display:none}
+.on{animation:pop .34s cubic-bezier(.3,1.5,.5,1)}@keyframes pop{from{opacity:0;transform:scale(.7) translateY(10px)}}
+.dots{display:flex;gap:6px;padding:6px 2px;height:22px;align-items:center}.dots i{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.35;animation:dot 1s infinite}.dots i:nth-child(2){animation-delay:.16s}.dots i:nth-child(3){animation-delay:.32s}
+@keyframes dot{30%{opacity:1;transform:translateY(-4px)}60%{opacity:.35;transform:none}}
+.ctl{position:absolute;right:8px;bottom:8px;z-index:4;display:flex;flex-direction:column}
+.ctl button{width:44px;height:44px;border:0;background:none;color:var(--soft);cursor:pointer;display:grid;place-items:center;border-radius:50%}
+.ctl button:hover{background:var(--mine);color:var(--ink)}
+.tag{position:absolute;left:18px;bottom:20px;font-size:12px;line-height:1.3;color:var(--soft);z-index:4;width:48px}
+/* the form is the chat's reply box */
+form{grid-area:form;position:relative;z-index:5;max-width:520px;width:100%;margin-top:12px}
+.box{display:flex;background:var(--tile);border:1px solid var(--strong);border-radius:999px;padding:5px;height:60px}
+.box:focus-within{outline:2px solid var(--ring);outline-offset:2px}
+.box input{flex:1;border:0;background:none;color:var(--ink);font:inherit;font-size:17px;padding:0 8px 0 18px;outline:none}
+.box input::placeholder{color:var(--soft);opacity:1}
+.box button{flex:none;border:0;border-radius:999px;background:var(--btn);color:var(--btnT);font:inherit;font-weight:600;font-size:16px;padding:0 20px;cursor:pointer}
+.box button:hover{background:var(--btnH)}.box button:active{transform:scale(.97)}.box button[disabled]{opacity:.65;cursor:default}
+.bad .box{border-color:var(--err)}
+.say{font-size:14px;line-height:1.45;color:var(--soft);margin-top:10px;padding-left:20px;min-height:41px}
+.say.err{color:var(--err);font-weight:600}.say.ok{color:var(--ink);font-weight:600}
+@media(min-width:860px){
+.top{height:80px}
+.grid{grid-template:"h chat" auto "sub chat" auto "form chat" 1fr / minmax(0,1.05fr) minmax(0,1fr);column-gap:56px;align-items:start}
+h1{padding-top:clamp(20px,10vh,112px)}.sub{font-size:19px;margin-top:22px}form{margin-top:32px}
+.chat{height:min(640px,calc(100vh - 104px));min-height:580px;margin:0}
+#sage{width:318px;height:378px;bottom:22px}
+.talk{inset:0 0 404px;padding:0 28px}.b{font-size:18px;max-width:370px;padding:14px 20px}.he{min-width:230px}.he::after{left:176px;border-width:16px 0 0 18px;bottom:-15px}
+.ctl{bottom:14px;right:14px}.tag{bottom:26px;left:28px}
+}
+</style>
+<main>
+<section class="hero"><div class="in">
+<div class="top"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0B0F08"/><path fill="#D9FF4C" d="M31.200 13.200h19.300v8H31.200zM22.500 28h28v8h-28zM13.500 42.800h37v8h-37z"/></svg>Aligned<a class="by" href="/" aria-label="Made by Luxe Soirée. Go to the company site"><span>by</span><svg viewBox="0 0 5016 824" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M 4294 1 C 4293 2, 4245 31, 4187 66 L 4082 129 4082 159 C 4082 176, 4082 189, 4082 190 C 4082 190, 4087 188, 4093 184 C 4099 181, 4108 176, 4113 174 C 4117 171, 4122 168, 4124 167 C 4125 166, 4127 166, 4127 166 C 4127 166, 4139 159, 4154 151 C 4192 130, 4199 126, 4208 121 C 4212 119, 4216 116, 4218 115 C 4219 114, 4221 114, 4221 114 C 4222 114, 4294 74, 4295 72 C 4296 71, 4296 63, 4296 37 C 4296 3, 4296 -1, 4294 1 M 3498 1 C 3498 2, 3496 8, 3495 16 C 3489 49, 3479 71, 3464 81 C 3451 92, 3429 99, 3402 103 C 3389 105, 3389 105, 3395 106 C 3434 111, 3458 120, 3472 135 C 3482 146, 3490 167, 3495 194 C 3496 202, 3498 208, 3498 209 C 3499 209, 3500 205, 3500 200 C 3504 173, 3513 149, 3525 135 C 3535 122, 3563 111, 3594 107 C 3606 105, 3607 105, 3602 104 C 3576 100, 3568 98, 3555 93 C 3530 84, 3517 71, 3508 43 C 3505 33, 3501 17, 3500 6 C 3499 3, 3499 1, 3498 1 M 2506 10 C 2390 19, 2307 79, 2283 171 C 2275 202, 2274 245, 2281 277 C 2290 324, 2319 364, 2364 391 C 2400 412, 2434 425, 2512 448 C 2593 471, 2640 492, 2670 517 C 2697 541, 2709 568, 2709 606 C 2709 642, 2696 674, 2670 701 C 2639 731, 2599 744, 2536 744 C 2467 744, 2425 728, 2385 687 C 2370 671, 2357 649, 2350 626 C 2347 619, 2345 614, 2345 614 C 2345 613, 2265 644, 2264 646 C 2261 648, 2273 678, 2283 696 C 2321 764, 2392 808, 2483 821 C 2502 823, 2555 824, 2577 823 C 2640 817, 2688 799, 2729 763 C 2763 734, 2787 692, 2796 644 C 2803 612, 2802 573, 2795 543 C 2780 483, 2734 436, 2656 404 C 2628 392, 2581 375, 2548 365 C 2454 337, 2425 324, 2397 297 C 2361 264, 2357 195, 2388 151 C 2415 110, 2467 87, 2530 87 C 2588 87, 2634 105, 2670 141 C 2685 156, 2698 175, 2702 190 C 2704 194, 2704 194, 2712 191 C 2768 170, 2783 164, 2784 164 C 2786 162, 2773 133, 2763 118 C 2723 58, 2662 22, 2582 12 C 2570 10, 2518 9, 2506 10 M 0 417 L 0 817 232 816 L 464 816 464 776 L 465 737 278 736 L 92 736 92 377 L 91 18 45 18 L 0 17 0 417 M 1721 239 C 1658 244, 1601 271, 1556 315 C 1519 353, 1493 403, 1482 457 C 1474 498, 1474 551, 1482 594 C 1504 710, 1584 795, 1691 818 C 1725 825, 1773 826, 1811 819 C 1884 806, 1942 769, 1981 711 C 1992 695, 2001 677, 2000 676 C 1999 675, 1929 647, 1928 647 C 1927 647, 1926 648, 1926 649 C 1926 650, 1923 655, 1921 659 C 1894 706, 1844 735, 1778 742 C 1720 747, 1675 736, 1639 706 C 1607 680, 1582 639, 1574 597 C 1571 586, 1570 571, 1570 565 L 1570 561 1789 561 C 1945 561, 2010 560, 2010 559 C 2013 555, 2015 494, 2013 473 C 2005 365, 1937 281, 1832 249 C 1800 239, 1758 235, 1721 239 M 3077 239 C 2986 246, 2915 287, 2868 358 C 2837 404, 2821 463, 2821 532 C 2821 621, 2848 693, 2901 746 C 2944 789, 2999 814, 3065 822 C 3080 824, 3120 824, 3136 822 C 3263 810, 3358 726, 3382 603 C 3386 580, 3388 568, 3388 539 C 3389 487, 3383 446, 3368 409 C 3366 406, 3365 402, 3364 400 C 3361 392, 3350 371, 3343 360 C 3300 293, 3231 251, 3146 240 C 3132 238, 3091 237, 3077 239 M 4177 238 C 4072 246, 3987 308, 3947 405 C 3914 486, 3918 593, 3958 673 C 3999 757, 4074 811, 4165 822 C 4180 824, 4217 824, 4234 822 C 4319 815, 4388 776, 4431 711 C 4439 698, 4451 678, 4450 676 C 4450 675, 4379 646, 4378 647 C 4377 647, 4375 651, 4372 656 C 4342 712, 4281 743, 4200 743 C 4158 743, 4124 733, 4096 712 C 4058 684, 4033 644, 4023 596 C 4020 582, 4018 562, 4019 561 C 4020 561, 4119 560, 4240 560 L 4460 560 4461 547 C 4464 526, 4463 469, 4461 455 C 4446 358, 4386 286, 4295 253 C 4262 241, 4215 235, 4177 238 M 4729 238 C 4701 240, 4665 248, 4647 257 C 4583 285, 4540 325, 4510 383 C 4488 426, 4478 471, 4478 526 C 4478 596, 4495 655, 4530 707 C 4573 771, 4635 810, 4713 822 C 4729 824, 4786 823, 4803 821 C 4889 807, 4951 767, 4992 698 C 4999 686, 5004 676, 5003 676 C 5002 675, 4931 646, 4930 646 C 4930 646, 4928 650, 4926 653 C 4904 698, 4857 729, 4800 739 C 4767 745, 4730 744, 4704 737 C 4643 723, 4595 672, 4578 606 C 4575 594, 4571 568, 4572 563 L 4572 561 4793 561 L 5013 560 5014 546 C 5016 527, 5016 471, 5014 459 C 5003 367, 4945 292, 4857 257 C 4821 242, 4770 235, 4729 238 M 3876 243 C 3837 246, 3799 261, 3770 283 C 3755 294, 3735 314, 3728 324 C 3726 326, 3725 327, 3724 327 C 3724 326, 3723 311, 3722 293 C 3721 275, 3720 257, 3720 253 L 3719 246 3680 246 L 3641 246 3641 531 L 3640 815 3643 816 C 3644 816, 3663 816, 3686 816 L 3726 816 3727 651 C 3727 488, 3727 486, 3729 474 C 3747 369, 3820 314, 3922 329 C 3932 330, 3934 331, 3935 329 C 3935 329, 3935 310, 3935 287 L 3936 246 3933 246 C 3927 243, 3892 241, 3876 243 M 484 246 C 483 247, 483 599, 485 613 C 493 718, 540 786, 623 812 C 661 825, 711 827, 753 819 C 801 809, 841 784, 867 747 C 870 742, 874 738, 874 737 C 876 734, 876 735, 877 757 C 880 792, 881 814, 882 815 C 883 817, 956 817, 958 816 C 959 815, 959 757, 959 530 L 959 246 918 246 C 895 246, 876 246, 875 246 C 875 247, 874 321, 874 411 C 874 567, 874 583, 871 602 C 862 672, 826 720, 771 737 C 730 750, 677 747, 643 730 C 599 708, 573 661, 569 596 C 569 591, 568 585, 568 584 C 568 583, 568 506, 568 414 L 568 246 526 246 C 503 246, 485 246, 484 246 M 991 246 C 991 247, 1034 310, 1087 387 C 1141 464, 1185 527, 1185 528 C 1186 530, 1185 533, 1176 544 C 1171 552, 1163 564, 1158 571 C 1153 578, 1142 595, 1132 609 C 1122 623, 1102 653, 1086 675 C 1071 697, 1043 738, 1024 765 C 1002 797, 990 815, 991 816 C 992 817, 1083 817, 1086 816 C 1088 815, 1226 609, 1231 599 C 1233 596, 1233 596, 1234 598 C 1235 599, 1268 648, 1308 708 C 1347 767, 1379 815, 1380 816 C 1381 817, 1477 817, 1478 816 C 1478 815, 1436 754, 1384 679 C 1333 604, 1288 540, 1286 536 L 1281 530 1305 495 C 1318 476, 1332 457, 1335 453 C 1338 449, 1349 432, 1360 417 C 1394 367, 1461 271, 1467 263 C 1470 258, 1474 253, 1475 251 C 1476 249, 1478 247, 1478 247 C 1478 246, 1465 246, 1428 246 L 1379 246 1357 280 C 1265 416, 1236 459, 1235 461 C 1233 462, 1229 457, 1160 354 L 1088 246 1039 246 C 1009 246, 991 246, 991 246 M 3455 246 C 3455 247, 3455 375, 3455 531 C 3455 789, 3455 815, 3456 816 C 3458 817, 3537 817, 3538 816 C 3539 815, 3539 757, 3539 530 L 3539 246 3497 246 C 3475 246, 3456 246, 3455 246 M 1726 320 C 1662 326, 1606 371, 1582 435 C 1576 449, 1569 481, 1571 485 C 1571 486, 1595 486, 1746 486 L 1920 486 1920 480 C 1922 447, 1908 407, 1884 379 C 1850 336, 1788 313, 1726 320 M 3089 319 C 3087 319, 3081 320, 3076 321 C 3041 325, 3000 343, 2975 366 C 2933 405, 2913 457, 2913 531 C 2913 610, 2936 666, 2983 704 C 3036 748, 3125 755, 3193 723 C 3239 700, 3274 656, 3288 602 C 3298 562, 3299 506, 3290 466 C 3281 427, 3266 399, 3239 372 C 3212 345, 3177 328, 3136 321 C 3126 319, 3096 318, 3089 319 M 4175 320 C 4105 328, 4047 379, 4027 448 C 4024 458, 4019 484, 4020 486 C 4021 487, 4369 487, 4370 485 C 4373 412, 4324 346, 4251 326 C 4229 320, 4194 317, 4175 320 M 4728 320 C 4658 327, 4597 382, 4579 453 C 4575 468, 4572 485, 4574 486 C 4574 486, 4653 486, 4749 486 L 4922 486 4922 478 C 4923 454, 4916 425, 4902 401 C 4875 354, 4828 326, 4770 320 C 4759 319, 4738 318, 4728 320"/></svg></a></div>
+<div class="grid">
+<h1>Finally, someone to talk money with.</h1>
+<p class="sub">Meet Sage, the AI coach inside Aligned. He helps you budget, pay off debt and split the bill, one small step a day. No lectures. No loans.</p>
+<div class="chat" id="chat">
+  <div class="talk" aria-hidden="true"><div class="b me" id="me">do I have food at home</div><div class="b he" id="he">You have rice, a lime and a dream. We've worked with less.</div></div>
+  <svg id="sage" viewBox="30 -90 926 1100" role="img" aria-label="Sage, a green star-shaped character"></svg>
+  <span class="tag">Sample chat</span>
+  <div class="ctl">
+    <button type="button" id="pause" aria-label="Pause the sample chat"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path id="pp" d="M5 3h3.500v14H5zM11.500 3H15v14h-3.500z"/></svg></button>
+    <button type="button" id="next" aria-label="Show the next sample chat"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+  <p class="sr" id="heard" role="status"></p>
+</div>
+<form id="join" novalidate>
+  <label class="sr" for="email">Email address</label>
+  <div class="box"><input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" placeholder="you@email.com" aria-describedby="say" required maxlength="254"><button id="go">Join waitlist</button></div>
+  <p class="say" id="say" role="status">We'll only email you about Aligned. Unsubscribe any time.</p>
+  </form>
+</div>
+</div></section>
+
+<style>
+.does{padding-block:clamp(64px,9vw,120px) clamp(16px,2vw,24px)}h2{font-size:clamp(30px,4.4vw,48px);line-height:1.08}
+.does ul{list-style:none;margin:clamp(24px,3vw,40px) 0 0;padding:0;display:grid;gap:16px}
+.does li{background:var(--tile);border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:6px}
+.does h3{font-size:20px;line-height:1.3}.does li p{color:var(--soft);font-size:16px}
+.ex{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:22px}.ex .b{font-size:15.5px;max-width:88%}.ex .he{min-width:0}.ex .he::after{display:none}
+.note{font-size:14px;color:var(--soft);padding-top:16px}
+@media(min-width:760px){.does ul{grid-template-columns:repeat(2,minmax(0,1fr))}.does li{padding:28px}}
+</style>
+<section class="does"><div class="in">
+<h2>What you can do with Sage</h2>
+<ul id="list"></ul>
+<p class="note">Sample chats with made-up numbers.</p>
+</div></section>
+
+<style>
+.never .tile{background:#171717;color:#fff;--ring:#D9F99D;border-radius:24px;padding:clamp(32px,5vw,56px) clamp(24px,5vw,56px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+:root[data-theme=dark] .never .tile{background:#262626}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .never .tile{background:#262626}}
+.never h2{font-size:clamp(32px,5vw,56px);line-height:1.04}
+.never a{display:inline-grid;place-items:center;height:48px;padding:0 24px;border-radius:999px;background:#D9F99D;color:#171717;font-weight:600;text-decoration:none}
+.never a:hover{background:#BEF264}
+.never{padding-bottom:clamp(24px,4vw,56px)}.never .fine{flex:1 0 100%;max-width:76ch;margin-top:clamp(0px,2vw,16px);font-size:14px;line-height:1.5;color:#C6C6C6}
+</style>
+<section class="never"><div class="in"><div class="tile"><h2>Your money.<br>Your goals.<br>Aligned.</h2><a href="#join">Join waitlist</a><p class="fine">Aligned is not a bank and does not offer loans, cash advances or credit. Sage gives general money coaching, not financial, tax or investment advice.</p></div></div></section>
+</main>
+
+<script src="/sage.js"></script>
+<script>
+{
+/* Sign-ups go to the MailerLite form "Aligned waitlist" */
+const SIGNUP_ENDPOINT = "https://assets.mailerlite.com/jsonp/2296011/forms/207853864372667630/subscribe";
+
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const S=SageEngine;
+S.addState('smug',{eHW:48,eA:.42,bLamt:1,bLout:-70,bLin:-74,bLbend:4,bRamt:1,bRout:-104,bRin:-92,bRbend:14,mW:112,mD:26,mY:496,mTilt:-20,mX:6,lean:-14,tilt:-3,sway:5,swayHz:.3,armN:24,curlN:-44,armFar:8});
+S.addState('deadpan',{eHW:44,eA:.52,mW:86,mD:0,mY:512,idle:0,breathe:.6});
+const sage=S.createSage($('sage'),{effects:true,follow:true,tappable:false,idleTurns:false,face:1}); // 1 = turned to the right, -1 = to the left
+
+/* [what you say, what Sage says, his mood]. Text only: no pose here moves his mouth like speech. */
+const CHATS=[
+ ['','Hey. I\'m Sage. I live in a money app. The rent is reasonable.','hello'],
+ ['where do I sign up','Right there. The long box. I\'ve been standing by it all day.','smug'],
+ ['I only bought one candle','Your card says six. Big fan of the one, though.','smug'],
+ ['do I have food at home','You have rice, a lime and a dream. We\'ve worked with less.','thinking'],
+ ['I\'m scared to look at my balance','We\'ll look together. I\'ll make the faces, you just hold the phone.','caring'],
+ ['it was on sale','You saved $20 by spending $80. I respect the story.','smug'],
+ ['I made a payment!!','I saw! I did a lap around the app. It\'s a small app. I\'m winded.','celebrate'],
+ ['I forgot I had that subscription','It didn\'t forget you. $14.99 a month, like a tiny anniversary.','deadpan'],
+ ['be honest, how bad is it','Fixable. That\'s my honest face. I only brought the one.','calm'],
+ ['can we not talk about last weekend','Never heard of it. Hi. New week.','shrug'],
+ ['payday!!!','Love this for us. Let\'s give it jobs before it gets ideas.','thrilled'],
+ ['I picked up dinner myself','You walked? That\'s $15 in delivery fees you didn\'t pay.','proud'],
+ ['what do you do all day','Mostly math. Some worrying. I stretch on Tuesdays.','content'],
+ ['should I text my ex','That\'s outside my department. Late fees, I can do.','shrug'],
+];
+let i=0,timer=0,due=0,left=0,fn=null,paused=still,busy=false;
+/* one timer that can be held: hidden tab, pause button */
+const run=()=>{clearTimeout(timer);if(!fn||document.hidden)return;due=performance.now()+left;timer=setTimeout(()=>{const f=fn;fn=null;f()},left)};
+const wait=(ms,f)=>{fn=f;left=ms;run()};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){clearTimeout(timer);if(fn)left=Math.max(200,due-performance.now())}else run()});
+const show=(el,txt)=>{el.hidden=false;el.classList.remove('on');void el.offsetWidth;el.textContent=txt;el.classList.add('on')};
+const typing=()=>{show($('he'),'');$('he').innerHTML='<span class="dots"><i></i><i></i><i></i></span>'};
+const read=s=>2600+s.length*52;
+/* one exchange: your line, dots, his line, time to read it */
+function play(me,he,mood,after){
+ clearTimeout(timer);fn=null;$('he').hidden=true;$('me').hidden=!me;
+ if(still){if(me)show($('me'),me);show($('he'),he);sage.setState(mood);return after&&after()}
+ const answer=()=>{typing();sage.setState(me?'listening':'content');wait(900+he.length*9,()=>{show($('he'),he);sage.setState(mood);wait(read(he),()=>after&&after())})};
+ if(me){show($('me'),me);sage.setState('content');wait(650,answer)}else answer()}
+const go=()=>{const c=CHATS[i];play(...c,()=>{if(!paused&&!busy){i=(i+1)%CHATS.length;go()}})};
+const next=say=>{if(busy)return;i=(i+1)%CHATS.length;go();if(say)$('heard').textContent=(CHATS[i][0]?'You: '+CHATS[i][0]+'. ':'')+'Sage: '+CHATS[i][1]};
+$('chat').addEventListener('click',e=>{if(!e.target.closest('button'))next()});
+$('next').onclick=()=>next(true);
+const drawPause=()=>{$('pp').setAttribute('d',paused?'M5 3l12 7-12 7z':'M5 3h3.500v14H5zM11.500 3H15v14h-3.500z');$('pause').setAttribute('aria-label',(paused?'Play':'Pause')+' the sample chat')};
+$('pause').onclick=()=>{paused=!paused;drawPause();if(!paused&&!busy&&!fn)next()};
+if(still)$('pause').remove();else drawPause();
+go();
+
+/* ---------- waitlist ---------- */
+const KEY='aligned-waitlist',HINT=$('say').textContent;
+const store={get(){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch{return[]}},add(e){try{localStorage.setItem(KEY,JSON.stringify([...this.get(),e]))}catch{}}};
+const say=(t,k='')=>{$('say').textContent=t;$('say').className='say '+k;const bad=k==='err';$('join').classList.toggle('bad',bad&&!busy);$('email').setAttribute('aria-invalid',bad)};
+const sageSays=(me,he,mood)=>{busy=true;play(me,he,mood,()=>{})};
+const resume=()=>{if(busy){busy=false;if(!paused)wait(2500,()=>next())}};
+const joined=e=>{sageSays('put me on the list','Almost in. I emailed you a link. Tap it and I\'ll write your name down.','celebrate');say('One more step: open the email we just sent and tap the link to confirm.','ok');$('email').value=''};
+$('email').addEventListener('input',()=>{if($('say').className.trim()!=='say'){say(HINT);resume()}});
+$('join').addEventListener('submit',async ev=>{ev.preventDefault();
+ const f=$('email'),e=f.value.trim();busy=false;
+ if(!e){say('Add your email first, then press the button.','err');sageSays('','You sent me a blank. Mysterious. I need an email, though.','smug');f.focus();return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(e)){say('That email looks incomplete. Try the form name@email.com.','err');sageSays(e.length<34?e:'','So close. I think a piece of that email fell off.','thinking');f.focus();return}
+ if(store.get().includes(e.toLowerCase())){say('We already have that email. If you haven\'t yet, tap the link in your inbox to confirm.','ok');sageSays('put me on the list','Again? I already have you. Check your inbox for my link.','smug');return}
+ if(!SIGNUP_ENDPOINT){say('Preview only: sign-ups aren\'t connected yet, so this email was not saved.','err');sageSays('put me on the list','I\'d love to. Nobody has plugged me in yet, so I didn\'t save that.','deadpan');return}
+ const b=$('go');b.disabled=true;b.textContent='Adding…';say('Adding you to the waitlist…');
+ const c=new AbortController(),to=setTimeout(()=>c.abort(),12000);
+ try{const d=new FormData();d.append('fields[email]',e);d.append('ml-submit','1');d.append('anticsrf','true');const r=await fetch(SIGNUP_ENDPOINT,{method:'POST',body:d,headers:{Accept:'application/json'},signal:c.signal});
+  if(r.status===409){store.add(e.toLowerCase());say('You\'re already on the waitlist.','ok');sageSays('put me on the list','Again? You\'re already on it. I\'m flattered.','smug')}
+  else if(r.ok&&(await r.json()).success===true){store.add(e.toLowerCase());joined(e)}else throw 0}
+ catch{say('That didn\'t go through, so you\'re not on the list yet. Please try again.','err');sageSays('put me on the list','The internet dropped it. I saw the whole thing. Try once more?','caring')}
+ finally{clearTimeout(to);b.disabled=false;b.textContent='Join waitlist'}
+});
+document.querySelector('.never a').addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:still?'auto':'smooth'});$('email').focus({preventScroll:true})});
+
+$('list').innerHTML=[
+ ['Check in every day','Tell him how yesterday went. Get one thing to do today.','Ordered delivery again. Kind of annoyed at myself.','It happens. One thing today: cook the chicken you already paid for.'],
+ ['Find money you\'re losing','He spots forgotten subscriptions, price increases and fees.','anything weird this month?','Your streaming bill went up $4. They were hoping we wouldn\'t notice.'],
+ ['Split the bill','Scan the receipt and pick who had what.','dinner was $129, three of us','$43 each. Nobody has to do math at the table.'],
+ ['Keep your streak','Miss a day? A freeze covers you.','I missed yesterday','Covered. We never have to talk about it.'],
+].map(([h,p,a,b])=>`<li><div><h3>${h}</h3><p>${p}</p></div><div class="ex"><div class="b me">${a}</div><div class="b he">${b}</div></div></li>`).join('');
+}
+</script>
+
+</body>
+</html>
