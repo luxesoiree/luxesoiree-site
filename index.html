@@ -15,7 +15,8 @@
 <meta property="og:url" content="https://luxesoireellc.com/">
 <style>
 @font-face{font-family:"Albert Sans";src:url(/albert-sans.woff2) format("woff2");font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--ink:#000;--soft:#545454;--line:#DADADA;--lime:#D9FF4C}
+@font-face{font-family:"Inter";src:url(/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--ink:#000;--soft:#545454;--line:#DADADA;--lime:#D9FF4C;--app:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text",Inter,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
@@ -90,12 +91,12 @@ h1{font-size:clamp(46px,12.4vw,96px);line-height:.98}
 <style>
 .app{padding:clamp(64px,8vw,112px) 0 clamp(72px,10vw,136px)}
 .app .head{display:grid;gap:26px}
-.id{display:flex;align-items:center;gap:18px}.id svg{width:clamp(52px,5.4vw,72px);height:auto;flex:none}
+.id{display:flex;align-items:center;gap:18px}.id h2{font-family:var(--app);font-weight:600;letter-spacing:-.02em}.id svg{width:clamp(52px,5.4vw,72px);height:auto;flex:none}
 h2{font-size:clamp(44px,6vw,80px);line-height:1}
 .say{font-size:clamp(19px,1.7vw,23px);line-height:1.45;max-width:26em;color:var(--soft);text-wrap:pretty}
 .app .btn{background:#000;color:#fff}.app .btn:hover{background:#333}
 .small{font-size:14px;line-height:1.5;color:var(--soft)}.join .small{margin-top:12px}
-.demo{margin-top:clamp(36px,5vw,64px);background:#F1F6E2;border-radius:28px;display:grid;overflow:clip}
+.demo{font-family:var(--app);margin-top:clamp(36px,5vw,64px);background:#F1F6E2;border-radius:28px;display:grid;overflow:clip}
 .tabs{padding:14px;display:grid;gap:2px;align-content:center}
 .tabs button{border:0;background:none;text-align:left;padding:14px 18px;border-radius:16px;cursor:pointer;min-height:52px;display:block;width:100%}
 .tabs b{display:block;font-weight:600;font-size:18px;line-height:1.35}.tabs span{display:none;color:#4B5240;font-size:16px;line-height:1.45;margin-top:3px}
@@ -109,7 +110,7 @@ h2{font-size:clamp(44px,6vw,80px);line-height:1}
 .days{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:16px 0 18px;text-align:center;font-size:14px}.days i{display:grid;place-items:center;aspect-ratio:1;border-radius:10px;background:var(--lime);margin-bottom:5px}.days .f i{background:#D6E6FF}.days svg{width:56%}
 .who{display:flex;align-items:flex-end;gap:4px;margin-top:14px}
 #sage{width:150px;height:178px;flex:none;margin-bottom:6px;overflow:visible}
-.bub{background:#D9F0A3;border-radius:20px 20px 20px 6px;padding:13px 17px;font-size:16px;line-height:1.42;margin-bottom:62px;max-width:17em}
+.bub{text-wrap:balance;background:#D9F0A3;border-radius:20px 20px 20px 6px;padding:13px 17px;font-size:16px;line-height:1.42;margin-bottom:62px;max-width:17em}
 .note{margin-top:14px}
 @media(min-width:760px){
 .app .head{grid-template-columns:minmax(0,1fr) auto;align-items:end}.head .say{grid-column:1}.join{grid-column:2;grid-row:1/3;max-width:250px}
